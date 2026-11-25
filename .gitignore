@@ -1,0 +1,8 @@
+/data/
+/*.gz
+.idea/
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
