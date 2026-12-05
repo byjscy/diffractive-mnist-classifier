@@ -37,3 +37,9 @@ python train_d2nn.py
 | `data/` | 本地数据目录，运行准备脚本后生成 MNIST 官方训练集和测试集。 |
 
 较早版本使用的本地数据位于 `data/historical/`。评估时请使用官方独立训练集和测试集。
+
+## 卸载（Windows）
+
+关闭程序，在解压的 `diffractive-mnist-classifier-main` 或克隆的 `diffractive-mnist-classifier` 文件夹中双击 [uninstall-diffractive-mnist-classifier.cmd](uninstall-diffractive-mnist-classifier.cmd)。先核对窗口里列出的完整路径，输入 `diffractive-mnist-classifier` 确认，直接回车即可取消。
+
+卸载程序按本版本清单核对文件名和 SHA-256。自己改过的文件、个人数据、其他软件和共享环境均保留。原始 ZIP、Git 历史和目录也会保留。遇到文件占用会提示并保留卸载程序，关闭软件后可重试。
